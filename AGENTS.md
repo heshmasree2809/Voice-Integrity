@@ -1,11 +1,3 @@
-
-## What Lovable manages
-
-Rules outside this block are the project's own. Change the pieces below in
-Lovable, not by hand. With the [Lovable MCP](https://mcp.lovable.dev)
-connected, `send_message` asks Lovable to do it; otherwise ask the user to
-use the editor.
-
 - **Database.** Do not add or edit `supabase/migrations/` or `drizzle/`.
   Ask Lovable to change the schema.
 - **Generated files.** Do not edit a file whose header says it is automatically
