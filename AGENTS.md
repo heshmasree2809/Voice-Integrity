@@ -26,7 +26,5 @@ use the editor.
   connector is enabled, calls go through the connector gateway and need
   `LOVABLE_API_KEY`. When Lovable does not provide one, users can bring their
   own key and store it in Secrets.
-- **Secrets.** Lovable manages them. Do not put secret values in the repo.
-<!-- LOVABLE:END -->
 
 The 3D visualization uses three.js with the `3d-game` skill. Before changing its rendering or performance, read that skill when available. Why: rendering and performance issues in three.js scenes often have non-obvious causes.
