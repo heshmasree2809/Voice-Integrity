@@ -94,7 +94,7 @@ Develop a deepfake speech detection model that learns to identify genuine and AI
 | 🎯 Prediction Consistency | Encourages stable predictions across degraded views |
 | 📊 Evaluation | Uses EER, AUC and F1-score |
 
----
+----
 
 ## 🧠 Model Architecture
 
