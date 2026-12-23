@@ -41,7 +41,7 @@ Develop a deepfake speech detection model that learns to identify genuine and AI
 
 ## 🎧 Research Concept
 
-```textt
+```text
               🎙️ INPUT AUDIO
                     |
                     v
