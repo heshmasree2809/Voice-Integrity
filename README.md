@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎙️ DCL DEEPFAKE SPEECH DETECTIONn
+# 🎙️ DCL DEEPFAKE SPEECH DETECTION
 
 ### 🔊 Detecting Synthetic Voices Through Degradation-Consistent Learning
 
